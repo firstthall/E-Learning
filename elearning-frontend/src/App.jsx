@@ -5,14 +5,7 @@ import { AuthProvider } from "./context/AuthContext";
 import ErrorBoundary from "./components/ErrorBoundary";
 import RouteEffects from "./components/RouteEffects";
 
-// LandingPage sengaja TIDAK di-lazy: itu halaman pertama yang dilihat
-// pengunjung publik, jadi menundanya hanya menambah waktu tampil.
 import LandingPage from "./Pages/Auth/LandingPage";
-
-// Halaman lain dipisah per-route dengan React.lazy supaya satu halaman tidak
-// perlu mengunduh kode SEMUA halaman sekaligus (sebelumnya satu bundel 788KB).
-// Yang paling terbantu: @fullcalendar yang cuma dipakai 3 halaman kalender,
-// dan video 2,5MB yang cuma dipakai halaman verifikasi OTP.
 const Login = lazy(() => import("./Pages/Auth/Login"));
 const Create = lazy(() => import("./Pages/Auth/Create"));
 const Forgot = lazy(() => import("./Pages/Auth/Forgot"));

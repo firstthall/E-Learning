@@ -31,3 +31,7 @@ dist-ssr
 .env.*
 !.env.example
 elearning-backend/
+
+# Backend folders
+elearning-backend/
+elearning backend/
